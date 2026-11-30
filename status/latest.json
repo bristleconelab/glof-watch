@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-23",
+ "as_of": "2026-11-30",
  "window_days": 120,
- "generated": "2026-11-23T12:08:59Z",
+ "generated": "2026-11-30T13:18:53Z",
  "lakes": [
   {
    "id": "imja_tsho",
@@ -9,11 +9,11 @@
    "country": "Nepal",
    "type": "moraine-dammed",
    "status": "OK",
-   "recent_km2": 2.0368,
-   "baseline_km2": 1.9868,
-   "change_pct": 2.5,
-   "clear_scenes": 9,
-   "last_scene": "2026-11-22",
+   "recent_km2": 2.0421,
+   "baseline_km2": 1.9884,
+   "change_pct": 2.7,
+   "clear_scenes": 10,
+   "last_scene": "2026-11-27",
    "map": "https://www.google.com/maps/@27.8987,86.9240,3000m/data=!3m1!1e3",
    "series": [
     [
@@ -51,6 +51,10 @@
     [
      "2026-11-22",
      2.0483
+    ],
+    [
+     "2026-11-27",
+     2.036
     ]
    ]
   },
@@ -74,11 +78,11 @@
    "country": "Pakistan",
    "type": "ice-dammed",
    "status": "OK",
-   "recent_km2": 0.0006,
+   "recent_km2": 0.0,
    "baseline_km2": 0.0,
    "change_pct": null,
-   "clear_scenes": 9,
-   "last_scene": "2026-11-17",
+   "clear_scenes": 10,
+   "last_scene": "2026-11-25",
    "map": "https://www.google.com/maps/@36.3630,74.5650,3000m/data=!3m1!1e3",
    "series": [
     [
@@ -116,6 +120,10 @@
     [
      "2026-11-17",
      0.0
+    ],
+    [
+     "2026-11-25",
+     0.0
     ]
    ]
   },
@@ -124,12 +132,12 @@
    "name": "Merzbacher ice-dammed lake",
    "country": "Kyrgyzstan",
    "type": "ice-dammed",
-   "status": "OK",
-   "recent_km2": 0.4866,
-   "baseline_km2": 0.1348,
-   "change_pct": 260.8,
-   "clear_scenes": 10,
-   "last_scene": "2026-10-25",
+   "status": "GROWTH",
+   "recent_km2": 1.0609,
+   "baseline_km2": 0.1224,
+   "change_pct": 766.7,
+   "clear_scenes": 11,
+   "last_scene": "2026-11-29",
    "map": "https://www.google.com/maps/@42.2125,79.8650,3000m/data=!3m1!1e3",
    "series": [
     [
@@ -171,6 +179,10 @@
     [
      "2026-10-25",
      0.8508
+    ],
+    [
+     "2026-11-29",
+     1.271
     ]
    ]
   }
