@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-07",
  "window_days": 120,
- "generated": "2026-11-30T13:18:53Z",
+ "generated": "2026-12-07T13:01:34Z",
  "lakes": [
   {
    "id": "imja_tsho",
@@ -9,11 +9,11 @@
    "country": "Nepal",
    "type": "moraine-dammed",
    "status": "OK",
-   "recent_km2": 2.0421,
-   "baseline_km2": 1.9884,
-   "change_pct": 2.7,
-   "clear_scenes": 10,
-   "last_scene": "2026-11-27",
+   "recent_km2": 2.0532,
+   "baseline_km2": 1.9901,
+   "change_pct": 3.2,
+   "clear_scenes": 12,
+   "last_scene": "2026-12-07",
    "map": "https://www.google.com/maps/@27.8987,86.9240,3000m/data=!3m1!1e3",
    "series": [
     [
@@ -55,6 +55,14 @@
     [
      "2026-11-27",
      2.036
+    ],
+    [
+     "2026-12-02",
+     2.0767
+    ],
+    [
+     "2026-12-07",
+     2.0296
     ]
    ]
   },
@@ -78,17 +86,13 @@
    "country": "Pakistan",
    "type": "ice-dammed",
    "status": "OK",
-   "recent_km2": 0.0,
+   "recent_km2": 0.5982,
    "baseline_km2": 0.0,
    "change_pct": null,
    "clear_scenes": 10,
-   "last_scene": "2026-11-25",
+   "last_scene": "2026-12-07",
    "map": "https://www.google.com/maps/@36.3630,74.5650,3000m/data=!3m1!1e3",
    "series": [
-    [
-     "2026-08-02",
-     0.0
-    ],
     [
      "2026-08-17",
      0.0
@@ -124,6 +128,10 @@
     [
      "2026-11-25",
      0.0
+    ],
+    [
+     "2026-12-07",
+     1.1965
     ]
    ]
   },
