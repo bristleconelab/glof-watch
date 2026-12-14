@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-14",
  "window_days": 120,
- "generated": "2026-12-07T13:01:34Z",
+ "generated": "2026-12-14T18:56:52Z",
  "lakes": [
   {
    "id": "imja_tsho",
@@ -9,11 +9,11 @@
    "country": "Nepal",
    "type": "moraine-dammed",
    "status": "OK",
-   "recent_km2": 2.0532,
-   "baseline_km2": 1.9901,
-   "change_pct": 3.2,
-   "clear_scenes": 12,
-   "last_scene": "2026-12-07",
+   "recent_km2": 2.0499,
+   "baseline_km2": 1.999,
+   "change_pct": 2.5,
+   "clear_scenes": 14,
+   "last_scene": "2026-12-12",
    "map": "https://www.google.com/maps/@27.8987,86.9240,3000m/data=!3m1!1e3",
    "series": [
     [
@@ -63,6 +63,14 @@
     [
      "2026-12-07",
      2.0296
+    ],
+    [
+     "2026-12-09",
+     2.0627
+    ],
+    [
+     "2026-12-12",
+     2.0372
     ]
    ]
   },
