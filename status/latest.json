@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-21",
  "window_days": 120,
- "generated": "2026-12-14T18:56:52Z",
+ "generated": "2026-12-21T10:21:53Z",
  "lakes": [
   {
    "id": "imja_tsho",
@@ -97,14 +97,10 @@
    "recent_km2": 0.5982,
    "baseline_km2": 0.0,
    "change_pct": null,
-   "clear_scenes": 10,
+   "clear_scenes": 9,
    "last_scene": "2026-12-07",
    "map": "https://www.google.com/maps/@36.3630,74.5650,3000m/data=!3m1!1e3",
    "series": [
-    [
-     "2026-08-17",
-     0.0
-    ],
     [
      "2026-08-27",
      0.0
